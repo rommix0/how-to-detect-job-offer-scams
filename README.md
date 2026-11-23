@@ -34,14 +34,15 @@ One checked box is enough to walk away.
 
 **What the agreement asked for:**
 
-| Option | You do | They do | Split |
-|---|---|---|---|
+| Option                   | You do                                                                                                            | They do                                                                                             | Split             |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ----------------- |
 | 1. AI training platforms | Create a new email account and hand it over. Prepare a new laptop they can access remotely. Receive all payments. | Create profiles on AI data-labeling and evaluation platforms, pass the assessments, and do the work | You 40%, them 60% |
-| 2. Remote jobs | Attend interviews and daily calls | Find jobs, write your résumés and applications, and do the actual technical work | 50/50 |
+| 2. Remote jobs           | Attend interviews and daily calls                                                                                 | Find jobs, write your résumés and applications, and do the actual technical work                    | 50/50             |
 
 **Why it's a scam, and a legal risk for you:** This is an **identity-rental / "laptop farm" scheme**. The U.S. FBI has publicly warned that overseas operatives, including ones working for sanctioned states, recruit people in other countries to front for them this way. You would be the one committing fraud against the employer or platform, with your name on every contract, tax form, and payment. People who hosted laptops and handled payments for these schemes have been **criminally prosecuted and imprisoned**.
 
 **Tells:**
+
 - A vague, flattering opener ("came across your work") with no specific project mentioned
 - The real pitch arrives only after you reveal you need money
 - "You'll manage the payments and share the profit"
@@ -55,6 +56,7 @@ One checked box is enough to walk away.
 **Why it's suspicious:** Some legitimate agencies use white-label partners, but this structure is also exactly how hidden or sanctioned dev teams get work. Clients believe they're working with *you*. If the team behind you is fraudulent, sanctioned, or simply delivers garbage, *you* are the one exposed.
 
 **Tells:**
+
 - **The sender's display name didn't match the email signature.** The account name was a random-looking string, and the signature used a different, professional-sounding name.
 - It was sent from a **free webmail account**, not the company's own domain, even though the company had a domain
 - **The company domain was less than 8 months old** and on a cheap top-level domain (check this yourself; see [Verifying an offer](#verifying-an-offer))
@@ -167,6 +169,6 @@ Most unsolicited offers aren't worth your time. You'll do better going out and l
 
 ## Contributing
 
-Seen a scam that's not covered here? Open an issue or pull request describing the pattern and its tells. **Strip all names of people and companies, email addresses, domains, and links** before submitting. The goal is to teach the pattern, not to name anyone.
+Seen a scam that's not covered here, or anything that needs touching up? Open an issue or pull request describing the pattern and its tells. **Strip all names of people and companies, email addresses, domains, and links** before submitting. The goal is to teach the pattern, not to name anyone.
 
 *This guide is general information, not legal advice.*
