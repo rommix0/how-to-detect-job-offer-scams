@@ -1,0 +1,172 @@
+# How to Detect Job Offer Scams
+
+A field guide for developers, especially if you're new to the software field and getting your first unsolicited "opportunities."
+
+Once you have a public code profile, a portfolio, or a résumé online, scammers will find you. Many of these offers sound professional, and some target developers specifically: they need your identity, your machine, or your trust in running code.
+
+> Privacy note: every example here is anonymized. No real names of people or companies are used, and none should be added.
+
+---
+
+## The 30-second test
+
+A real job or client **pays you for your work**. Stop reading the offer if it asks for any of the following:
+
+- [ ] **Your identity:** applying, interviewing, or holding accounts in *your* name while someone else does the work
+- [ ] **Your accounts:** creating a new email, freelance, or platform account and handing over the login
+- [ ] **Your hardware:** setting up a laptop or computer they can control remotely
+- [ ] **Your bank account:** receiving payments and forwarding money, gift cards, or crypto to them
+- [ ] **Your money first:** fees for training, equipment, certification, background checks, or "unlocking" earnings
+- [ ] **Your trust in their code:** running their repo, installer, or "meeting app" on your main machine
+- [ ] **Your sensitive data before a written offer:** government ID number, bank details, ID photos
+
+One checked box is enough to walk away.
+
+---
+
+## Scams seen in the wild (real case studies, anonymized)
+
+### Case A: The "collaborator" who wants to rent your identity
+
+**How it started:** A cold email: *"I came across your work on [code-hosting site]. I'm a developer who usually works solo. Would you be open to working together? No pressure, just a chat first."*
+
+**The pivot:** When the target mentioned they were between gigs, the sender replied with a link to a "collaboration agreement." The link text showed a document-sharing URL, but the link actually pointed to an unrelated redirect/tracking domain. The emails also had a hidden read-tracking pixel.
+
+**What the agreement asked for:**
+
+| Option | You do | They do | Split |
+|---|---|---|---|
+| 1. AI training platforms | Create a new email account and hand it over. Prepare a new laptop they can access remotely. Receive all payments. | Create profiles on AI data-labeling and evaluation platforms, pass the assessments, and do the work | You 40%, them 60% |
+| 2. Remote jobs | Attend interviews and daily calls | Find jobs, write your résumés and applications, and do the actual technical work | 50/50 |
+
+**Why it's a scam, and a legal risk for you:** This is an **identity-rental / "laptop farm" scheme**. The U.S. FBI has publicly warned that overseas operatives, including ones working for sanctioned states, recruit people in other countries to front for them this way. You would be the one committing fraud against the employer or platform, with your name on every contract, tax form, and payment. People who hosted laptops and handled payments for these schemes have been **criminally prosecuted and imprisoned**.
+
+**Tells:**
+- A vague, flattering opener ("came across your work") with no specific project mentioned
+- The real pitch arrives only after you reveal you need money
+- "You'll manage the payments and share the profit"
+- Asking for a *new* account or a *new* laptop. They need a clean identity they control.
+- Disguised links (the displayed URL doesn't match the real destination)
+
+### Case B: "You're the face, our team does the work"
+
+**The pitch:** A "partnership" in which you find clients, run sales calls, lead standups and demos, and act as the main point of contact. Their unnamed "engineering team" handles all architecture, code, and deployment. Revenue split is "set per project." Next step: book a call.
+
+**Why it's suspicious:** Some legitimate agencies use white-label partners, but this structure is also exactly how hidden or sanctioned dev teams get work. Clients believe they're working with *you*. If the team behind you is fraudulent, sanctioned, or simply delivers garbage, *you* are the one exposed.
+
+**Tells:**
+- **The sender's display name didn't match the email signature.** The account name was a random-looking string, and the signature used a different, professional-sounding name.
+- It was sent from a **free webmail account**, not the company's own domain, even though the company had a domain
+- **The company domain was less than 8 months old** and on a cheap top-level domain (check this yourself; see [Verifying an offer](#verifying-an-offer))
+- A **chat app handle** was listed as a primary contact method
+- No company address, legal entity, portfolio, team names, or example numbers
+- Read-tracking pixels in the emails
+
+**If you engage anyway:** Ask who the engineers are, where they're based, and for the registered business entity and verifiable references. Walk away if they ask for client-facing accounts in your name, for payments to flow through your bank, or for you to present their code as your own.
+
+---
+
+## Other common scams
+
+### Obvious once you know them
+
+**Fake check / equipment scam**
+You're "hired" fast and sent a check to buy home-office equipment from their "approved vendor." You deposit it and pay the vendor (the scammer), and days later the check bounces. You're out the money.
+*Tell:* Any employer that sends you money so you can send money to someone else.
+
+**Pay-to-play**
+You have to pay for training, certification, software licenses, a "starter kit," or a background check before you start.
+*Tell:* Real employers pay these costs themselves.
+
+**Task / "optimization" jobs**
+Easy online tasks like rating apps or "boosting" products, with earnings shown in a dashboard. Soon you have to *deposit* money (usually crypto) to "unlock" a task tier or withdraw your earnings.
+*Tell:* Any job where you pay to get paid.
+
+**Payment processing / reshipping**
+"Receive payments for our clients and forward them," or "receive packages and reship them." You're laundering stolen money or goods, and you're the one police will find.
+*Tell:* Your bank account or home address *is* the job.
+
+**Offers without a real interview**
+A job offer after a short text-only chat, often on a messaging app, followed immediately by requests for your ID number, bank details, or ID photos.
+*Tell:* Legitimate hiring has real interviews with identifiable people. Tax and payroll paperwork comes *after* a written offer, through an HR system.
+
+### Not obvious (these catch experienced developers too)
+
+**The malicious take-home assessment**
+A recruiter, often impersonating a real company, sends a repo: "clone it, run it, fix this bug." The code hides malware in a dependency, an install/`postinstall` script, a config file, an obfuscated line far off-screen, or a test file. Running it steals browser passwords, session cookies, SSH keys, API tokens, and crypto wallets.
+*Variant:* "Our interview uses a custom video-call app," or "your meeting software needs an update. Download it here."
+*Defense:* Never run interview code on your main machine. Read the install scripts and dependency manifest first. Use a throwaway VM or container with no credentials, no wallets, and no logged-in browser. Only join calls through software you installed yourself from the official source.
+
+**"Test our dApp" / web3 gigs**
+"Help us test our app: connect your wallet and sign this transaction," or "run this node/bot for us." The signature approves a drain of your wallet.
+*Defense:* Never connect a real wallet or sign anything for a "job."
+
+**Lookalike recruiters**
+A real company's name and logo, but the email domain is slightly off (an extra hyphen, `-careers`, `-hr`, `-jobs`, or a different top-level domain), or the recruiter's profile is brand new with few connections.
+*Defense:* Find the company's careers page yourself (don't follow the email's link), confirm the role is listed there, and contact them through the official site.
+
+**Moving off-platform**
+A freelance client asks to move off the marketplace "to avoid fees," then pays with a reversible method or a fake escrow site, or just disappears after delivery. Off-platform, you lose all payment protection.
+*Defense:* Keep work and payment on-platform, or require milestone payments that clear before you deliver.
+
+**Fake payment proof / chargebacks**
+The client sends a "payment sent" screenshot or pays with a method they can reverse, takes the code, then disputes the payment.
+*Defense:* Wait until the funds have actually cleared in your account. A screenshot isn't payment.
+
+**Unpaid "trial work"**
+The take-home is suspiciously large and specific, like a full feature, an integration, or a working MVP. It may be free labor for their actual product.
+*Defense:* Reasonable assessments take a few hours and are clearly toy problems. If it's real work, ask to be paid for it.
+
+**The slow-burn "mentor"**
+A friendly industry contact who chats for weeks, then introduces an "investment opportunity" or a trading platform.
+*Defense:* Career contacts don't pitch investments.
+
+---
+
+## Verifying an offer
+
+1. **Check the sender's address.** Real recruiters use the company's own domain, not free webmail. Make sure the display name matches the signature.
+2. **Look up the domain's age.** Search for an RDAP or WHOIS lookup tool and enter the domain. A "company" with years of claimed experience on a domain registered a few months ago is a red flag.
+3. **Hover before you click.** Check whether a link's real destination matches the text shown. Redirectors and URL shorteners in a recruiting email are a bad sign.
+4. **Go around them.** Find the company's official site yourself and confirm the person and role through it.
+5. **Ask boring questions.** Ask for the legal entity name, business address, who you'd report to, how you'd be paid, and a written contract. Scammers go vague or push urgency.
+6. **Notice the timing.** Watch for an offer that gets more specific right after you mention you need money.
+7. **Sandbox all their code.** Use a VM or container, read the scripts first, and keep no secrets on the box.
+
+---
+
+## If you already engaged
+
+- **Stop replying.** Don't announce that you're reporting them.
+- **Sent money?** Contact your bank or payment provider immediately. Some transfers can be stopped if you act fast.
+- **Shared ID numbers or ID photos?** Consider a credit freeze or fraud alert with your country's credit bureaus.
+- **Ran their code?** Assume the machine is compromised. Disconnect it from the network, then from a *different, clean* device change your passwords, revoke API tokens and SSH keys, sign out all sessions, and move any crypto to a new wallet. Then wipe the machine.
+- **Created accounts or set up a laptop for them?** Revoke their access, change the credentials, and report it (below). Keep records showing when you cut contact.
+
+## Reporting
+
+Save the original emails (with full headers), messages, and any documents as evidence.
+
+- **United States:** the FBI's Internet Crime Complaint Center (IC3) at ic3.gov, and the Federal Trade Commission at reportfraud.ftc.gov. You don't need to have lost money to file.
+- **Elsewhere:** your national fraud or cybercrime reporting agency.
+- **The platform:** use your email provider's "report phishing" option, and report the account on the job board, freelance marketplace, or code-hosting site where they contacted you.
+
+---
+
+## Better ways to find work
+
+Most unsolicited offers aren't worth your time. You'll do better going out and looking:
+
+- **Past clients, colleagues, and classmates.** Referrals are the highest-signal, lowest-risk source.
+- **Job boards and freelance marketplaces where you apply.** You start the contact and keep platform protections.
+- **Established IT staffing and contract agencies.** Verify the recruiter is on the agency's official site.
+- **AI training and evaluation platforms, under your own name.** These are legitimate ways to earn when you sign up directly. Never through a middleman who wants your account.
+- **Your own projects.** Sponsorships, paid hosting, or consulting around something you've built.
+
+---
+
+## Contributing
+
+Seen a scam that's not covered here? Open an issue or pull request describing the pattern and its tells. **Strip all names of people and companies, email addresses, domains, and links** before submitting. The goal is to teach the pattern, not to name anyone.
+
+*This guide is general information, not legal advice.*
