@@ -142,9 +142,9 @@ A recruiter, often impersonating a real company, sends a repo: "clone it, run it
 
 #### Lookalike recruiters
 
-A real company's name and logo, but the email domain is slightly off (an extra hyphen, `-careers`, `-hr`, `-jobs`, or a different top-level domain), or the recruiter's profile is brand new with few connections.
+A real company's name and logo, but the email domain is slightly off (an extra hyphen, `-careers`, `-hr`, `-jobs`, or a different top-level domain), or the recruiter's profile is brand new with few connections. Watch the profile photo too: none at all, a stock image, or an AI-generated face (too smooth, warped background, mismatched earrings). A missing photo alone proves nothing, since plenty of real people skip it. It matters when it shows up alongside the other signs.
 
-*Defense:* Find the company's careers page yourself (don't follow the email's link), confirm the role is listed there, and contact them through the official site.
+*Defense:* Find the company's careers page yourself (don't follow the email's link), confirm the role is listed there, and contact them through the official site. Reverse-image-search the recruiter's photo: if it turns up under another name, walk away.
 
 #### Moving off-platform
 
