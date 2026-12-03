@@ -24,7 +24,7 @@ One checked box is enough to walk away.
 
 ---
 
-## Scams seen in the wild (real case studies, anonymized)
+## Seen in the wild (real case studies, anonymized)
 
 ### Case A: The "collaborator" who wants to rent your identity
 
@@ -92,56 +92,82 @@ One checked box is enough to walk away.
 
 ### Obvious once you know them
 
-**Fake check / equipment scam**
+#### Fake check / equipment scam
+
 You're "hired" fast and sent a check to buy home-office equipment from their "approved vendor." You deposit it and pay the vendor (the scammer), and days later the check bounces. You're out the money.
+
 *Tell:* Any employer that sends you money so you can send money to someone else.
 
-**Pay-to-play**
+#### Pay-to-play
+
 You have to pay for training, certification, software licenses, a "starter kit," or a background check before you start.
+
 *Tell:* Real employers pay these costs themselves.
 
-**Task / "optimization" jobs**
+#### Task / "optimization" jobs
+
 Easy online tasks like rating apps or "boosting" products, with earnings shown in a dashboard. Soon you have to *deposit* money (usually crypto) to "unlock" a task tier or withdraw your earnings.
+
 *Tell:* Any job where you pay to get paid.
 
-**Payment processing / reshipping**
+#### Payment processing / reshipping
+
 "Receive payments for our clients and forward them," or "receive packages and reship them." You're laundering stolen money or goods, and you're the one police will find.
+
 *Tell:* Your bank account or home address *is* the job.
 
-**Offers without a real interview**
+#### Offers without a real interview
+
 A job offer after a short text-only chat, often on a messaging app, followed immediately by requests for your ID number, bank details, or ID photos.
+
 *Tell:* Legitimate hiring has real interviews with identifiable people. Tax and payroll paperwork comes *after* a written offer, through an HR system.
 
 ### Not obvious (these catch experienced developers too)
 
-**The malicious take-home assessment**
+#### The malicious take-home assessment
+
 A recruiter, often impersonating a real company, sends a repo: "clone it, run it, fix this bug." The code hides malware in a dependency, an install/`postinstall` script, a config file, an obfuscated line far off-screen, or a test file. Running it steals browser passwords, session cookies, SSH keys, API tokens, and crypto wallets.
+
 *Variant:* "Our interview uses a custom video-call app," or "your meeting software needs an update. Download it here."
+
 *Variant:* A video-assessment site says it can't reach your camera or microphone and gives you a "fix" command to paste into your terminal. The command installs malware.
+
 *Defense:* Never run interview code on your main machine. Read the install scripts and dependency manifest first. Use a throwaway VM or container with no credentials, no wallets, and no logged-in browser. Only join calls through software you installed yourself from the official source. No real hiring process asks you to paste a command into your terminal.
 
-**"Test our dApp" / web3 gigs**
+#### "Test our dApp" / web3 gigs
+
 "Help us test our app: connect your wallet and sign this transaction," or "run this node/bot for us." The signature approves a drain of your wallet.
+
 *Defense:* Never connect a real wallet or sign anything for a "job."
 
-**Lookalike recruiters**
+#### Lookalike recruiters
+
 A real company's name and logo, but the email domain is slightly off (an extra hyphen, `-careers`, `-hr`, `-jobs`, or a different top-level domain), or the recruiter's profile is brand new with few connections.
+
 *Defense:* Find the company's careers page yourself (don't follow the email's link), confirm the role is listed there, and contact them through the official site.
 
-**Moving off-platform**
+#### Moving off-platform
+
 A freelance client asks to move off the marketplace "to avoid fees," then pays with a reversible method or a fake escrow site, or just disappears after delivery. Off-platform, you lose all payment protection.
+
 *Defense:* Keep work and payment on-platform, or require milestone payments that clear before you deliver.
 
-**Fake payment proof / chargebacks**
+#### Fake payment proof / chargebacks
+
 The client sends a "payment sent" screenshot or pays with a method they can reverse, takes the code, then disputes the payment.
+
 *Defense:* Wait until the funds have actually cleared in your account. A screenshot isn't payment.
 
-**Unpaid "trial work"**
+#### Unpaid "trial work"
+
 The take-home is suspiciously large and specific, like a full feature, an integration, or a working MVP. It may be free labor for their actual product.
+
 *Defense:* Reasonable assessments take a few hours and are clearly toy problems. If it's real work, ask to be paid for it.
 
-**The slow-burn "mentor"**
+#### The slow-burn "mentor"
+
 A friendly industry contact who chats for weeks, then introduces an "investment opportunity" or a trading platform.
+
 *Defense:* Career contacts don't pitch investments.
 
 ---
