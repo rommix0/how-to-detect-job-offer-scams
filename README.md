@@ -66,6 +66,26 @@ One checked box is enough to walk away.
 
 **If you engage anyway:** Ask who the engineers are, where they're based, and for the registered business entity and verifiable references. Walk away if they ask for client-facing accounts in your name, for payments to flow through your bank, or for you to present their code as your own.
 
+### Case C: The recruiter who only wants your résumé
+
+**How it started:** A cold email from a personal webmail account, signed "Talent Acquisition Partner" with no company named. It said the sender had noticed the target was "open to work" and listed possible roles from junior developer to IT support, a poor fit for an experienced engineer. The job description was offered only if the target replied.
+
+**The pivot:** The next morning a follow-up arrived, styled as a "Re:" reply in the same thread even though the target had never answered. It opened with a generic "Hello," and asked about the target's "priorities," still with no role or company. The target replied asking for the role title, full job description, hiring company, salary range, and the agency's website. The sender then admitted to being an independent recruiter with no agency, website, or company profile. They sent a senior engineering posting at a well-known company, said they were "not claiming to represent" that company, and confirmed that applications go through the company's own careers site. The next step: send your résumé.
+
+**Why it's suspicious (not a proven scam):** Nothing confirmed fraud, and nothing suggested the named company was involved. But the recruiter added nothing. The application goes through the employer's own site anyway, so their only role is to get your résumé first. A résumé holds your name, contact details, location, and work history: enough to build a mailing list, resell your data, or seed identity fraud. A middleman holding your résumé may also claim to have "submitted" you, which can complicate your own direct application. A search also failed to find that exact posting (title and salary) on the company's pages or common job boards, though similar roles were listed. Treat a posting like this as unverified until you find it on the employer's site yourself.
+
+**Tells:**
+
+- A templated role list that doesn't match your experience, plus a claim to have spotted your "open to work" status
+- The job description held back until you reply
+- A follow-up sent before you replied, dressed up as a "Re:" with a generic greeting. That's an automated drip sequence.
+- Personal webmail, and no company, agency website, or company profile
+- Hedged, legal-sounding wording like "not claiming to represent" the employer
+- A résumé as the first ask, before you've seen anything you can verify
+- Read-tracking pixels in every email
+
+**What to do:** Don't send the résumé. If the role is on the employer's official careers page, apply there yourself. A short "thanks, I'll apply directly" is all the reply it needs.
+
 ---
 
 ## Other common scams
@@ -127,13 +147,14 @@ A friendly industry contact who chats for weeks, then introduces an "investment 
 
 ## Verifying an offer
 
-1. **Check the sender's address.** Real recruiters use the company's own domain, not free webmail. Make sure the display name matches the signature.
+1. **Check the sender's address.** Real recruiters use the company's own domain, not free webmail. Make sure the display name matches the signature. Passing email authentication (SPF, DKIM, DMARC) only proves the mail really came from that account. Any free webmail account passes, so it says nothing about whether the sender is trustworthy.
 2. **Look up the domain's age.** Search for an RDAP or WHOIS lookup tool and enter the domain. A "company" with years of claimed experience on a domain registered a few months ago is a red flag.
 3. **Hover before you click.** Check whether a link's real destination matches the text shown. Redirectors and URL shorteners in a recruiting email are a bad sign.
 4. **Go around them.** Find the company's official site yourself and confirm the person and role through it.
 5. **Ask boring questions.** Ask for the legal entity name, business address, who you'd report to, how you'd be paid, and a written contract. Scammers go vague or push urgency.
-6. **Notice the timing.** Watch for an offer that gets more specific right after you mention you need money.
-7. **Sandbox all their code.** Use a VM or container, read the scripts first, and keep no secrets on the box.
+6. **Pin down recruiters before sending anything.** Which company is the client, and which agency are you with (website, company profile)? Can I see the full job description, location, and salary range first? Do you have a signed agreement with the employer, and will the employer confirm it? Can I apply directly, and will you claim to represent me if I do?
+7. **Notice the timing.** Watch for an offer that gets more specific right after you mention you need money.
+8. **Sandbox all their code.** Use a VM or container, read the scripts first, and keep no secrets on the box.
 
 ---
 
