@@ -117,7 +117,8 @@ A job offer after a short text-only chat, often on a messaging app, followed imm
 **The malicious take-home assessment**
 A recruiter, often impersonating a real company, sends a repo: "clone it, run it, fix this bug." The code hides malware in a dependency, an install/`postinstall` script, a config file, an obfuscated line far off-screen, or a test file. Running it steals browser passwords, session cookies, SSH keys, API tokens, and crypto wallets.
 *Variant:* "Our interview uses a custom video-call app," or "your meeting software needs an update. Download it here."
-*Defense:* Never run interview code on your main machine. Read the install scripts and dependency manifest first. Use a throwaway VM or container with no credentials, no wallets, and no logged-in browser. Only join calls through software you installed yourself from the official source.
+*Variant:* A video-assessment site says it can't reach your camera or microphone and gives you a "fix" command to paste into your terminal. The command installs malware.
+*Defense:* Never run interview code on your main machine. Read the install scripts and dependency manifest first. Use a throwaway VM or container with no credentials, no wallets, and no logged-in browser. Only join calls through software you installed yourself from the official source. No real hiring process asks you to paste a command into your terminal.
 
 **"Test our dApp" / web3 gigs**
 "Help us test our app: connect your wallet and sign this transaction," or "run this node/bot for us." The signature approves a drain of your wallet.
@@ -162,15 +163,16 @@ A friendly industry contact who chats for weeks, then introduces an "investment 
 
 - **Stop replying.** Don't announce that you're reporting them.
 - **Sent money?** Contact your bank or payment provider immediately. Some transfers can be stopped if you act fast.
-- **Shared ID numbers or ID photos?** Consider a credit freeze or fraud alert with your country's credit bureaus.
+- **Shared ID numbers or ID photos?** Consider a credit freeze or fraud alert with your country's credit bureaus. In the U.S., IdentityTheft.gov walks you through a recovery plan.
 - **Ran their code?** Assume the machine is compromised. Disconnect it from the network, then from a *different, clean* device change your passwords, revoke API tokens and SSH keys, sign out all sessions, and move any crypto to a new wallet. Then wipe the machine.
 - **Created accounts or set up a laptop for them?** Revoke their access, change the credentials, and report it (below). Keep records showing when you cut contact.
+- **Watch for a second scam.** Anyone who contacts you offering to recover your money for a fee is running one, including people who claim to be from the FBI or another agency.
 
 ## Reporting
 
 Save the original emails (with full headers), messages, and any documents as evidence.
 
-- **United States:** the FBI's Internet Crime Complaint Center (IC3) at ic3.gov, and the Federal Trade Commission at reportfraud.ftc.gov. You don't need to have lost money to file.
+- **United States:** the FBI's Internet Crime Complaint Center (IC3) at ic3.gov, and the Federal Trade Commission at reportfraud.ftc.gov. You don't need to have lost money to file. Type these addresses yourself instead of searching for them: impostors buy look-alike search ads and pose as complaint-center staff. The real IC3 never asks for payment to recover lost funds.
 - **Elsewhere:** your national fraud or cybercrime reporting agency.
 - **The platform:** use your email provider's "report phishing" option, and report the account on the job board, freelance marketplace, or code-hosting site where they contacted you.
 
