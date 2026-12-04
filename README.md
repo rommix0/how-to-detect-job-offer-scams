@@ -57,34 +57,43 @@ One checked box is enough to walk away.
 
 **Tells:**
 
-- **The sender's display name didn't match the email signature.** The account name was a random-looking string, and the signature used a different, professional-sounding name.
-- It was sent from a **free webmail account**, not the company's own domain, even though the company had a domain
-- **The company domain was less than 8 months old** and on a cheap top-level domain (check this yourself; see [Verifying an offer](#verifying-an-offer))
-- A **chat app handle** was listed as a primary contact method
+- The sender's display name didn't match the email signature. The account name was a random-looking string, and the signature used a different, professional-sounding name.
+- It was sent from a free webmail account, not the company's own domain, even though the company had a domain
+- The company domain was less than 8 months old and on a cheap top-level domain (check this yourself; see [Verifying an offer](#verifying-an-offer))
+- A chat app handle was listed as a primary contact method
 - No company address, legal entity, portfolio, team names, or example numbers
 - Read-tracking pixels in the emails
 
 **If you engage anyway:** Ask who the engineers are, where they're based, and for the registered business entity and verifiable references. Walk away if they ask for client-facing accounts in your name, for payments to flow through your bank, or for you to present their code as your own.
 
-### Case C: The recruiter who only wants your résumé
+### Case C: The "recruiter" who only wants your résumé
 
 **How it started:** A cold email from a personal webmail account, signed "Talent Acquisition Partner" with no company named. It said the sender had noticed the target was "open to work" and listed possible roles from junior developer to IT support, a poor fit for an experienced engineer. The job description was offered only if the target replied.
 
 **The pivot:** The next morning a follow-up arrived, styled as a "Re:" reply in the same thread even though the target had never answered. It opened with a generic "Hello," and asked about the target's "priorities," still with no role or company. The target replied asking for the role title, full job description, hiring company, salary range, and the agency's website. The sender then admitted to being an independent recruiter with no agency, website, or company profile. They sent a senior engineering posting at a well-known company, said they were "not claiming to represent" that company, and confirmed that applications go through the company's own careers site. The next step: send your résumé.
 
+**When the résumé was refused:** The target asked twice for the email of the employer's hiring contact so they could talk to the company directly. The recruiter never gave it. Instead the story changed. The recruiter who wasn't representing the company was now "coordinating the initial recruitment process," and the résumé had to be reviewed "before moving forward with an introduction." The target refused again and linked a write-up of this exact pattern. The recruiter then dropped the résumé ask completely, praised "trust and transparency," and asked for a call. When the target mentioned they'd been getting scam emails, the recruiter echoed it back ("fraudulent recruitment approaches circulating these days") and booked a video call.
+
 **Why it's suspicious (not a proven scam):** Nothing confirmed fraud, and nothing suggested the named company was involved. But the recruiter added nothing. The application goes through the employer's own site anyway, so their only role is to get your résumé first. A résumé holds your name, contact details, location, and work history: enough to build a mailing list, resell your data, or seed identity fraud. A middleman holding your résumé may also claim to have "submitted" you, which can complicate your own direct application. A search also failed to find that exact posting (title and salary) on the company's pages or common job boards, though similar roles were listed. Treat a posting like this as unverified until you find it on the employer's site yourself.
+
+The follow-ups made it worse. Two claims can't both be true: either they have no part in hiring, or they control the introduction. The process reshaped itself after every "no": résumé first, then no résumé needed, then a call. A real recruiter's process doesn't bend to whatever you'll accept. The one thing that would settle it, a direct contact at the employer, never arrived. And moving from email to a live call raises the stakes: a call is where pressure, "verification" requests, and links to install software tend to show up.
 
 **Tells:**
 
-- A templated role list that doesn't match your experience, plus a claim to have spotted your "open to work" status
+- A claim to have spotted your "open to work" status, plus a templated role list that doesn't fit you. A specific, well-paid role appears only after you say what you want.
 - The job description held back until you reply
 - A follow-up sent before you replied, dressed up as a "Re:" with a generic greeting. That's an automated drip sequence.
 - Personal webmail, and no company, agency website, or company profile
-- Hedged, legal-sounding wording like "not claiming to represent" the employer
+- Hedged, legal-sounding wording about their role ("not claiming to represent" the employer) that shifts from one email to the next
 - A résumé as the first ask, before you've seen anything you can verify
-- Read-tracking pixels in every email
+- No answer when you ask for a direct contact at the employer
+- A process that changes every time you say no, ending in a push to a live call
+- Your own worries echoed back to you ("trust," "transparency," "so many scams out there")
+- Read-tracking pixels in the emails
 
 **What to do:** Don't send the résumé. If the role is on the employer's official careers page, apply there yourself. A short "thanks, I'll apply directly" is all the reply it needs.
+
+If you take the call anyway: send nothing beforehand, join only through a meeting link you create or type in yourself, and install nothing they send. Open by asking for the employer contact's name and email and the posting's link on the official careers page. End the call if they dodge. Never share ID numbers or bank details, never pay for anything, and don't share your screen.
 
 ---
 
@@ -179,7 +188,7 @@ A friendly industry contact who chats for weeks, then introduces an "investment 
 3. **Hover before you click.** Check whether a link's real destination matches the text shown. Redirectors and URL shorteners in a recruiting email are a bad sign.
 4. **Go around them.** Find the company's official site yourself and confirm the person and role through it.
 5. **Ask boring questions.** Ask for the legal entity name, business address, who you'd report to, how you'd be paid, and a written contract. Scammers go vague or push urgency.
-6. **Pin down recruiters before sending anything.** Which company is the client, and which agency are you with (website, company profile)? Can I see the full job description, location, and salary range first? Do you have a signed agreement with the employer, and will the employer confirm it? Can I apply directly, and will you claim to represent me if I do?
+6. **Pin down recruiters before sending anything.** Which company is the client, and which agency are you with (website, company profile)? Can I see the full job description, location, and salary range first? Can I talk to the employer's hiring contact directly? Do you have a signed agreement with the employer, and will the employer confirm it? Can I apply directly, and will you claim to represent me if I do?
 7. **Notice the timing.** Watch for an offer that gets more specific right after you mention you need money.
 8. **Sandbox all their code.** Use a VM or container, read the scripts first, and keep no secrets on the box.
 
